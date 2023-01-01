@@ -14,7 +14,7 @@ Command is used to internally generate command objects. It is also useful to kno
 |`help_msg`|A long description about the command, recommended that you use `set_help_msg()` to retain default formatting. | value of `usage`
 
 ### Functions
-#### `run`
+#### run
 Takes any arguments and keyword arguments and passes them to this command's `funct`
 Instead of allowing exceptions to pass, this function catches them and returns them. Not used internally but could be useful for custom code.
 | Argument | Expected Value | Required |Description |
