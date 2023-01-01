@@ -17,7 +17,7 @@ pip install PyCommandsTool
 ```
 
 ## Documentation
-**Getting Started:** [Commands()](https://github.com/HavenSelph/PyCommands/wiki/Documentation#commands) | [add_command()](https://github.com/HavenSelph/PyCommands/wiki/Documentation#add_command) | [execute()](https://github.com/HavenSelph/PyCommands/wiki/Documentation#excute)
+**Getting Started:** [Commands()](https://github.com/HavenSelph/PyCommands/wiki/Documentation#commands) | [add_command()](https://github.com/HavenSelph/PyCommands/wiki/Documentation#add_command) | [execute()](https://github.com/HavenSelph/PyCommands/wiki/Documentation#excute)\
 **Want to use PyCommandsTool to its fullest?:** [help command](https://github.com/HavenSelph/PyCommands/wiki/Documentation#__help_command) | [command class](https://github.com/HavenSelph/PyCommands/wiki/Documentation#command)
 
 The documentation should be enough to get you producing some high quality scripts using this tool. If you need to know more than what the documentation describes, you can actually see the source code referenced by the documentation in each part. You could also just look at the source itself, good luck, and happy scripting!
