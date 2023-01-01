@@ -11,8 +11,16 @@ PyCommandsTool, through the magic of [Decorators](https://peps.python.org/pep-03
 - Auto generated help command to list all of your commands and their uses. (Requires you to set them explicitly.)
 - Very customizable settings so you can use this tool how you want to!
 
+## Installing
+```
+pip install PyCommandsTool
+```
+
 ## Documentation
-placeholder!!!!!
+**Getting Started:** [Commands()](https://github.com/HavenSelph/PyCommands/wiki/Documentation#commands) | [add_command()](https://github.com/HavenSelph/PyCommands/wiki/Documentation#add_command) | [execute()](https://github.com/HavenSelph/PyCommands/wiki/Documentation#excute)
+**Want to use PyCommandsTool to its fullest?:** [help command](https://github.com/HavenSelph/PyCommands/wiki/Documentation#__help_command) | [command class](https://github.com/HavenSelph/PyCommands/wiki/Documentation#command)
+
+The documentation should be enough to get you producing some high quality scripts using this tool. If you need to know more than what the documentation describes, you can actually see the source code referenced by the documentation in each part. You could also just look at the source itself, good luck, and happy scripting!
 
 ## Example Code
 ```python  
