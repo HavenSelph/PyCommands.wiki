@@ -73,7 +73,7 @@ def usage(self, name: str = None):
 |`ListError`|`ParseError`|`parse` passed an invalid list format
 |`PositionalPlacementError`|`ParseError`|`parse` passed a positional argument after a keyword one.
 
-### Arugments
+### Arguments
 | Name | Expected Value | Required | Description
 |-|-|-|-|
 |`no_such_command_flag`|`string`|No|`{}` replaced with command
